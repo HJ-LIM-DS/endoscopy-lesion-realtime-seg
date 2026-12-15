@@ -1,4 +1,4 @@
-# Endoscopy Lesion Real-time Segmentation
+# 내시경 병변 실시간 분할
 
 내시경 병변 실시간 분할 프로젝트. 누수 없는 멀티센터 데이터 파이프라인, 외부 센터(OOD) 일반화 검증, 내시경 특화 노이즈 대응, TensorRT 정밀도 사다리(FP32/FP16/INT8) 기반 실시간 추론을 다룬다.
 
