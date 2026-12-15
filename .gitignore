@@ -1,0 +1,43 @@
+# 비밀값
+.env
+*.env
+!.env.example
+*API KEY*.txt
+
+# 원본 데이터(읽기 전용, 라이선스상 재배포 금지)와 파생 캐시
+raw_data/
+data_cache/
+cache/
+
+# 비공개 자료: 지원 기록, 면접 기출, 에이전트 토론 산출물
+JD.txt
+*.pdf
+_orchestration/
+
+# 실험 산출물
+wandb/
+outputs/
+runs/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.engine
+*.plan
+*.trt
+*.cache
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
